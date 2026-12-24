@@ -113,8 +113,8 @@ const PROJECTS = [
     title: { es: "FitPocket", en: "FitPocket" },
     shortDesc: { es: "Aplicación Personal de Fitness", en: "Personal Fitness App" },
     fullDesc: {
-      es: "Sistema Full-Stack completo de planes de entrenamiento y dietas creados por la IA, que se organiza con checkins diarios automatizados. Incluye un cálculo de ICM promedio, onboarding para que cada usuario ingrese sus datos personales, y más funcionalidades. Por ahora el proyecto se encuentra en desarrollo.",
-      en: "Full-Stack system for training plans and AI-generated diet plans, organized with automated daily check-ins. Includes caloric calculations, user onboarding, and more features. The project is currently in development."
+      es: "Sistema Full-Stack completo de planes de entrenamiento y dietas creados por la IA, que se organiza con checkins diarios automatizados. Incluye un cálculo de ICM promedio, onboarding para que cada usuario ingrese sus datos personales, y más funcionalidades.",
+      en: "Full-Stack system for training plans and AI-generated diet plans, organized with automated daily check-ins. Includes caloric calculations, user onboarding, and more features."
     },
     tech: ["Node.js", "Vite", "MongoDB", "React", "bcrypt", "JWT", "Git", "Figma", "Groq"],
     github: "https://github.com/Sofipow-007/FitPocket",
