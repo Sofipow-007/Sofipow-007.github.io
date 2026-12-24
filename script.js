@@ -7,17 +7,85 @@ const PROJECTS = [
 
   {
     title: { es: "PIXIE", en: "PIXIE" },
-    shortDesc: { es: "Asistente de escritorio en ESP32", en: "ESP32 desktop assistant" },
+    shortDesc: { es: "Asistente de escritorio con IA", en: "Desktop assistant with AI" },
     fullDesc: {
-      es: "Reloj de escritorio inteligente realizado en ESP32 con pantalla OLED que centraliza información y controles que están disponibles en el celular u otras apps. Tiene una cara animada en 'Stand By', y estamos implementando una aplicación web que se comunique con el dispositivo para configurar alarmas, mostrar notificaciones, controlar el cronómetro y más funcionalidades. El proyecto se encuentra en desarrollo.",
-      en: "Smart desktop clock built on ESP32 with an OLED screen that centralizes information and controls available on mobile apps. Shows an animated face in standby, and we're developing a web app to communicate with the device for setting alarms, showing notifications, controlling the stopwatch and more features. The project is currently in development."
+      es: "Asistente de escritorio para Windows interactivo y modular, que asiste en productividad, estudio y control del sistema. Se mantiene al tanto de tus actividades diarias y te ayuda en las tareas que necesites. El proyecto se encuentra en desarrollo.",
+      en: "Desktop assistant for Windows that is interactive and modular, assisting with productivity, study, and system control. It keeps track of your daily activities and helps you with the tasks you need. The project is currently in development."
     },
-    tech: ["Arduino", "C++", "React", "JavaScript", "Figma"],
-    github: "https://github.com/Sofipow-007/PIXIE.git",
-    demo: "",
+    tech: ["Electron", "React", "Node.js", "JavaScript", "GitHub Actions", "APIs de IA"],
+    github: "",
+    demo: "https://pixie-2-0-tktq.vercel.app/",
     estado: "En Proceso",
     images: [
-      "assets/images/pixie/pixie-logoeyes.png"
+      "assets/images/pixie/icon-pixie.png",
+      "assets/images/pixie/PIXIE-Banner.png",
+    ],
+    participants: [
+      {
+        name: "Thomas Barrera Fuentes",
+        github: "https://github.com/partengo"
+      },
+      {
+        name: "Mauro Beltran",
+        github: "https://github.com/MBJoel07"
+      },
+      {
+        name: "Lautaro Palombo",
+        github: "https://github.com/Lautaro-06"
+      },
+      {
+        name: "Sofia Power",
+        github: "https://github.com/Sofipow-007"
+      }
+    ]
+  },
+
+  // ============= FocusMind ===============
+
+  {
+    title: { es: "FocusMind", en: "FocusMind" },
+    shortDesc: { es: "Aplicación de productividad y concentración", en: "Productivity and focus app" },
+    fullDesc: {
+      es: "Aplicación Full-Stack de productividad y concentración que combina técnicas de Pomodoro, seguimiento de hábitos y gestión de tareas. Permite a los usuarios establecer metas, recibir recordatorios y analizar su progreso a lo largo del tiempo. El proyecto se encuentra en desarrollo.",
+      en: "Full-Stack application for productivity and focus that combines Pomodoro techniques, habit tracking, and task management. Allows users to set goals, receive reminders, and analyze their progress over time. The project is currently in development."
+    },
+    tech: ["Node.js", "Express.js", "MySQL", "React", "Vite", "JavaScript", "CSS", "Figma"],
+    github: "https://github.com/Sofipow-007/FocusMind",
+    estado: "En Proceso",
+    images: [
+      "assets/images/focusmind/logo-focusmind.png",
+      "assets/images/focusmind/FocusMind_Banner.png",
+    ],
+    participants: [
+      {
+        name: "Sofia Power",
+        github: "https://github.com/Sofipow-007"
+      }
+    ]
+  },
+
+  // =============== Barra ===============
+
+  {
+    title: { es: "Barra", en: "Barra" },
+    shortDesc: { es: "Sistema de control de stock y ventas", en: "Stock and sales management system" },
+    fullDesc: {
+      es: "Sistema interno de control de stock y ventas para locales gastronómicos, siendo una aplicación de uso exclusivo para el dueño. Permite agregar productos, registrar ventas, generar reportes y más funcionalidades.",
+      en: "Internal system for stock and sales management in gastronomic establishments, designed for exclusive use by the owner. Allows adding products, registering sales, generating reports and more features. The project is currently in development."
+    },
+    tech: ["Java", "Python", "FastAPI", "SQLite", "React", "Vite", "Node.js", "Express.js", "uvicorn", "MySQL"],
+    github: "https://github.com/Lautaro-06/Barra",
+    demo: "",
+    estado: "Finalizado",
+    images: [
+      "assets/images/barra/icon-barra.png",
+      "assets/images/barra/barra-banner.png",
+      "assets/images/barra/vender-pedido.png",
+      "assets/images/barra/mesas.png",
+      "assets/images/barra/cocina.png",
+      "assets/images/barra/admin-productos.png",
+      "assets/images/barra/admin-mesas.png",
+      "assets/images/barra/web-datos.png"
     ],
     participants: [
       {
@@ -48,12 +116,18 @@ const PROJECTS = [
       es: "Sistema Full-Stack completo de planes de entrenamiento y dietas creados por la IA, que se organiza con checkins diarios automatizados. Incluye un cálculo de ICM promedio, onboarding para que cada usuario ingrese sus datos personales, y más funcionalidades. Por ahora el proyecto se encuentra en desarrollo.",
       en: "Full-Stack system for training plans and AI-generated diet plans, organized with automated daily check-ins. Includes caloric calculations, user onboarding, and more features. The project is currently in development."
     },
-    tech: ["Node.js", "N8N", "MongoDB", "React", "bcrypt", "JWT", "Git", "Figma"],
+    tech: ["Node.js", "Vite", "MongoDB", "React", "bcrypt", "JWT", "Git", "Figma", "Groq"],
     github: "https://github.com/Sofipow-007/FitPocket",
-    demo: "",
-    estado: "En Proceso",
+    demo: "https://fitpocket-murex.vercel.app/",
+    estado: "Finalizado",
     images: [
       "assets/images/fitpocket/fitpocket-logo(with text&inverted)-blackbg.png",
+      "assets/images/fitpocket/fitpocket1.png",
+      "assets/images/fitpocket/fitpocket2.png",
+      "assets/images/fitpocket/fitpocket3.png",
+      "assets/images/fitpocket/fitpocket4.png",
+      "assets/images/fitpocket/fitpocket5.png",
+      "assets/images/fitpocket/fitpocket6.png",
     ],
     participants: [
       {
@@ -84,7 +158,7 @@ const PROJECTS = [
       es: "Aplicación Full-Stack en React que consume API, maneja estados y muestra libros por género, década y preferencias. Con NextRead nos encargamos de simplificar la búsqueda de libros y la calificación de los mismos, para que los usuarios puedan descubrir nuevas lecturas basadas en sus gustos y tendencias literarias. El proyecto se encuentra finalizado y disponible en GitHub.",
       en: "Full-Stack React application that consumes an API, manages state and displays books by genre, decade and user preferences. NextRead simplifies book discovery and rating, allowing users to find new reads based on their tastes and literary trends. The project is completed and available on GitHub."
     },
-    tech: ["Node.js", "MySQL", "JavaScript", "React", "Vite", "CSS", "bcrypt", "JWT", "Git", "Figma", "Express.js", "Sequelize"],
+    tech: ["Node.js", "MySQL", "React Router", "React", "Vite", "CSS", "bcrypt", "JWT", "Git", "Figma", "Express.js", "Sequelize"],
     github: "https://github.com/AlejoGuerraa/nextRead",
     demo: "",
     estado: "Finalizado",
@@ -129,12 +203,13 @@ const PROJECTS = [
       es: "Aplicación que se encarga de mandar paquetes en un rango de IPs válidos o a una dirección DNS existente, y que contiene algunas estadísticas realizadas con el comando netstat (protocolos de red, conexiones y routers activos). Contiene una interfaz amigable para el usuario.",
       en: "An application that sends packets across valid IP ranges or to a DNS address and gathers statistics with netstat (protocols, connections, active routers). Includes a user-friendly interface."
     },
-    tech: ["Java", "Git"],
+    tech: ["Java", "Git", "Eclipse", "NetStat", "IP Scanner", "DNS Lookup"],
     github: "https://github.com/Sofipow-007/Escaner-de-Red",
     demo: "",
     estado: "Finalizado",
     images: [
       "assets/images/netview/NetView-logo.png",
+      "assets/images/netview/netview-banner.png",
       "assets/images/netview/escanerRed-image1.png",
       "assets/images/netview/netview-ips.png",
       "assets/images/netview/netview-conexiones.png"
@@ -196,24 +271,59 @@ const SOFT_SKILLS = [
     }
   }
 ]
+
+// =======================================
+// TRAYECTORIA
+// =======================================
+const TIMELINE = [
+  {
+    title: { es: "Técnica en Computación", en: "Computer Technician" },
+    place: { es: "Escuela Técnica N.º 36 «Almirante Guillermo Brown»", en: "Technical School N.º 36 «Almirante Guillermo Brown»" },
+    date: { es: "Egresada", en: "Graduated" },
+    status: "done",
+    certificate: null // ej: "assets/certificates/titulo-tecnica.pdf"
+  },
+  {
+    title: { es: "Diseño Web Adaptativo", en: "Responsive Web Design" },
+    place: { es: "freeCodeCamp", en: "freeCodeCamp" },
+    date: { es: "En curso", en: "In progress" },
+    status: "progress",
+    certificate: ""
+  },
+  {
+    title: { es: "Enfoque AI-First", en: "AI-First Approach" },
+    place: { es: "Formación con orientación en implementar agentes de IA en proyectos de desarrollo", en: "Training focused on implementing AI agents in development projects" },
+    date: { es: "Finalizado", en: "Completed" },
+    status: "done",
+    certificate: "assets/docs/certificates/CertificadoAIFirst_Sofia_Power.pdf"
+  }
+];
+
 // Traducciones para la UI
 const TRANSLATIONS = {
   es: {
     "nav.about": "Sobre Mí",
+    "nav.trayectoria": "Trayectoria",
     "nav.skills": "Tecnologías",
     "nav.projects": "Proyectos",
     "nav.contact": "Contacto",
     "hero.available": "Disponible para trabajar",
-    "hero.sub": "Estudiante de escuela Técnica, desarrolladora especializada en BackEnd y Bases de Datos.",
+    "hero.sub": "Técnica en Computación, desarrollo Full-Stack y administración de bases de datos.",
     "hero.github": "Ver GitHub",
     "hero.cv": "Descargar CV",
     "about.title": "Sobre Mí",
-    "about.bio": "Soy una estudiante de la Escuela Técnica N°36 \"Almirante Guillermo Brown\". Me dedico a programar mayormente en Full-Stack, implementando conocimientos en JavaScript, Python, Java, base de datos (relacionales o no relacionales), sistemas embebidos, y comenzando a programar en C++.",
-    "about.bio2": "Logré participar en proyectos grupales e individuales, utilizando herramientas como GitHub para el control de versiones y Postman para probar APIs. Me gusta aprender nuevas tecnologías y enfrentar desafíos de programación, siempre buscando mejorar mis habilidades y contribuir a proyectos interesantes.",
-    "about.bio3": "Actualmente, estoy desarrollando un curso de \"Desarrollo de Diseño Web Adaptativo\" en FreeCodeCamp, lo que me ha permitido profundizar mis conocimientos en diseño web y mejorar mis habilidades en la creación de interfaces atractivas y funcionales. A su vez, estoy haciendo un curso con enfoque AI-First, para poder fortalecer una mentalidad activa orientada a la inteligencia artificial en la programación.",
+    "about.bio": "Soy Técnica en Computación, con interés en el desarrollo Full Stack y las bases de datos. Trabajo con JavaScript, Python y Java. Logré participar en proyectos grupales e individuales, utilizando herramientas como GitHub para el control de versiones y Postman para probar APIs. Me gusta aprender nuevas tecnologías y enfrentar desafíos de programación, siempre buscando mejorar mis habilidades y contribuir a proyectos interesantes.",
+    "about.trajectoryTitle": "Trayectoria",
+    "about.educationTitle": "Técnica en Computación",
+    "about.education": "Egresada de la Escuela Técnica N.º 36 «Almirante Guillermo Brown».",
+    "about.courseWebTitle": "Diseño Web Adaptativo",
+    "about.courseWeb": "freeCodeCamp · En curso",
+    "about.courseAiTitle": "Enfoque AI-First",
+    "about.courseAi": "Formación en curso",
     "about.softTitle": "Habilidades Blandas",
     "about.softClosing": "Cada proyecto que encaré me enseñó algo nuevo — no solo de tecnología, sino de cómo trabajar con otros, adaptarme a lo inesperado y seguir adelante cuando algo no funciona a la primera.",
     "about.avatarAlt": "Foto de perfil",
+    "timeline.title": "Trayectoria",
     "skills.title": "Tecnologías",
     "skills.lenguajes": "Lenguajes",
     "skills.frontend": "Frontend",
@@ -224,7 +334,7 @@ const TRANSLATIONS = {
     "modal.techTitle": "Tecnologías",
     "modal.participants": "Participantes",
     "modal.github": "Ver código",
-    "modal.demo": "Ver demo",
+    "modal.demo": "Ver página",
     "contact.title": "Contacto",
     "contact.sub": "¿Tenés un proyecto en mente o querés charlar? Escribime.",
     "contact.nameLabel": "Nombre:",
@@ -241,20 +351,27 @@ const TRANSLATIONS = {
   },
   en: {
     "nav.about": "About Me",
+    "nav.trayectoria": "Path",
     "nav.skills": "Technologies",
     "nav.projects": "Projects",
     "nav.contact": "Contact",
     "hero.available": "Available for work",
-    "hero.sub": "Technical school student, developer specialized in Backend and Databases.",
+    "hero.sub": "Computing technician, Full-Stack developer and Database administrator.",
     "hero.github": "View GitHub",
     "hero.cv": "Download CV",
     "about.title": "About Me",
-    "about.bio": "I'm a student at the Technical School N°36 'Almirante Guillermo Brown'. I mostly work Full-Stack implementing knowledge in JavaScript, Python, Java, databases (relational and non-relational), systems embedded, and I'm starting with C++.",
-    "about.bio2": "I've participated in group and individual projects, using tools like GitHub for version control and Postman for API testing. I enjoy learning new technologies and facing programming challenges, always aiming to improve my skills and contribute to interesting projects.",
-    "about.bio3": "I'm currently developing a course on \"Adaptive Web Design\" at FreeCodeCamp, which has allowed me to deepen my knowledge in web design and improve my skills in creating attractive and functional interfaces. I'm also taking a course on \"AI-First\" development to enhance my understanding of artificial intelligence in programming.",
+    "about.bio": "I'm a Computing Technician interested in Full-Stack development and databases. I work with JavaScript, Python, and Java. I've participated in both group and individual projects, using tools like GitHub for version control and Postman for API testing. I enjoy learning new technologies and tackling programming challenges, always striving to improve my skills and contribute to interesting projects.",
+    "about.trajectoryTitle": "Path",
+    "about.educationTitle": "Computing Technician",
+    "about.education": "Graduated from Technical School No. 36 “Almirante Guillermo Brown.”",
+    "about.courseWebTitle": "Responsive Web Design",
+    "about.courseWeb": "freeCodeCamp · In progress",
+    "about.courseAiTitle": "AI-First Approach",
+    "about.courseAi": "Training in progress",
     "about.softTitle": "Soft Skills",
     "about.softClosing": "Every project I tackled taught me something new — not just about technology, but about working with others, adapting to the unexpected, and pushing forward when things don't work the first time.",
     "about.avatarAlt": "Profile photo",
+    "timeline.title": "Path",
     "skills.title": "Technologies",
     "skills.lenguajes": "Languages",
     "skills.frontend": "Frontend",
@@ -265,7 +382,7 @@ const TRANSLATIONS = {
     "modal.techTitle": "Technologies",
     "modal.participants": "Participants",
     "modal.github": "View code",
-    "modal.demo": "View demo",
+    "modal.demo": "View page",
     "contact.title": "Contact",
     "contact.sub": "Have a project in mind or want to chat? Write me.",
     "contact.nameLabel": "Name:",
@@ -359,6 +476,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   renderProjects();
   renderSoftSkills();
+  renderTimeline();
   setupModal();
   setupContactForm();
 });
@@ -484,7 +602,16 @@ function openModal(project) {
   }
 
   // — Links —
-  document.getElementById("modal-github").href = project.github;
+  const githubBtn = document.getElementById("modal-github");
+  const githubLink = project.github?.trim();
+  if (githubLink) {
+    githubBtn.href = githubLink;
+    githubBtn.style.display = "inline-flex";
+  } else {
+    githubBtn.removeAttribute("href");
+    githubBtn.style.display = "none";
+  }
+
   const demoBtn = document.getElementById("modal-demo");
   if (project.demo) {
     demoBtn.href = project.demo;
@@ -516,6 +643,11 @@ function applyTranslations(lang) {
     } else {
       el.textContent = text;
     }
+    const softContainer = document.getElementById('soft-skills-container');
+    if (softContainer) renderSoftSkills();
+
+    const timelineContainer = document.getElementById('timeline-container');
+    if (timelineContainer) renderTimeline();   // ← agregar
   });
 
   // placeholders
@@ -583,6 +715,50 @@ function setupModal() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeModal();
   });
+}
+
+function renderTimeline() {
+  const container = document.getElementById("timeline-container");
+  if (!container) return;
+  container.innerHTML = "";
+
+  const labels = {
+    done: { es: "Completado", en: "Completed" },
+    progress: { es: "En curso", en: "In progress" }
+  };
+  const certText = {
+    view: { es: "Ver certificado", en: "View certificate" },
+    soon: { es: "Certificado próximamente", en: "Certificate coming soon" }
+  };
+
+  TIMELINE.forEach((item, i) => {
+    const el = document.createElement("div");
+    el.className = `timeline-item ${item.status}`;
+    el.style.transitionDelay = `${i * 0.1}s`;
+
+    let certBtn = "";
+    if (item.certificate) {
+      certBtn = `<a href="${item.certificate}" target="_blank" rel="noopener noreferrer" class="btn-ghost timeline-cert">${certText.view[currentLang]} ↗</a>`;
+    } else if (item.certificate !== null) {
+      certBtn = `<span class="timeline-cert disabled">${certText.soon[currentLang]}</span>`;
+    }
+
+    el.innerHTML = `
+      <span class="timeline-dot"></span>
+      <div class="timeline-card">
+        <div class="timeline-meta">
+          <span class="timeline-badge ${item.status}">${labels[item.status][currentLang]}</span>
+          <span class="timeline-date">${item.date[currentLang]}</span>
+        </div>
+        <h4 class="timeline-title">${item.title[currentLang]}</h4>
+        <p class="timeline-place">${item.place[currentLang]}</p>
+        ${certBtn}
+      </div>
+    `;
+    container.appendChild(el);
+  });
+
+  if (window.onCardsRendered) window.onCardsRendered();
 }
 
 // ============================================================
@@ -897,10 +1073,13 @@ function renderGallery(container, images) {
   // Sobreescribimos para agregar reveal automático a las cards dinámicas
   window.onCardsRendered = function () {
     document.querySelectorAll(
-      ".project-card:not(.observed), .soft-skill-card:not(.observed)"
+      ".project-card:not(.observed), .soft-skill-card:not(.observed), .timeline-item:not(.observed)"
     ).forEach((card, i) => {
-      card.classList.add("reveal");
-      card.style.transitionDelay = `${i * 0.08}s`;
+      // los ítems de la línea de tiempo ya traen su propio estilo de aparición
+      if (!card.classList.contains("timeline-item")) {
+        card.classList.add("reveal");
+        card.style.transitionDelay = `${i * 0.08}s`;
+      }
       card.classList.add("observed");
       observer.observe(card);
     });

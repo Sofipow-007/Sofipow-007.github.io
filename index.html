@@ -38,6 +38,7 @@
                 </select>
             </div>
             <a href="#sobre-mi" data-i18n="nav.about">Sobre Mi</a>
+            <a href="#trayectoria" data-i18n="nav.trayectoria">Trayectoria</a>
             <a href="#tecnologias" data-i18n="nav.skills">Tecnologías</a>
             <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
             <a href="#contacto" data-i18n="nav.contact">Contacto</a>
@@ -58,9 +59,9 @@
                     Estudiante de escuela Técnica, desarrolladora especializada en BackEnd y Bases de Datos.
                 </p>
                 <div class="hero-actions reveal reveal-delay-4">
-                    <a id="download-cv" class="btn-primary" href="assets/docs/Curriculum_Vitae_Sofia_Power_ES.pdf" download data-i18n="hero.cv">Descargar CV</a>
-                    <a href="https://github.com/Sofipow-007" target="_blank" class="btn-ghost"
-                        data-i18n="hero.github">
+                    <a id="download-cv" class="btn-primary" href="assets/docs/Curriculum_Vitae_Sofia_Power_ES.pdf"
+                        download data-i18n="hero.cv">Descargar CV</a>
+                    <a href="https://github.com/Sofipow-007" target="_blank" class="btn-ghost" data-i18n="hero.github">
                         Ver GitHub
                     </a>
                 </div>
@@ -82,22 +83,14 @@
 
         <div class="about-block reveal reveal-delay-2">
             <p id="bio" data-i18n="about.bio">
-                Soy una estudiante de la Escuela Técnica N°36 "Almirante Guillermo Brown"...
+                Soy Técnica en Computación, con interés en el desarrollo Full Stack y las bases de datos. Trabajo con
+                JavaScript, Python y Java. Logré participar en proyectos grupales e individuales, utilizando
+                herramientas como GitHub para el control de versiones y Postman para probar APIs. Me gusta aprender
+                nuevas tecnologías y enfrentar desafíos de programación, siempre buscando mejorar mis habilidades y
+                contribuir a proyectos interesantes.
             </p>
             <img id="avatar" src="https://avatars.githubusercontent.com/u/224655589?v=4" alt="Foto de perfil"
                 class="avatar" data-i18n-alt="about.avatarAlt" />
-        </div>
-
-        <div class="about-block reveal reveal-delay-3" style="margin-top: 16px;">
-            <p id="bio2" data-i18n="about.bio2">
-                Logré participar en proyectos grupales e individuales...
-            </p>
-        </div>
-
-        <div class="about-block reveal reveal-delay-4" style="margin-top: 16px;">
-            <p id="bio3" data-i18n="about.bio3">
-                Actualmente, estoy desarrollando un curso de "Desarrollo de Diseño Web Adaptativo" en FreeCodeCamp, lo que me ha permitido profundizar mis conocimientos en diseño web y mejorar mis habilidades en la creación de interfaces atractivas y funcionales. A su vez, estoy haciendo un curso con enfoque AI-First, para poder fortalecer una mentalidad activa orientada a la inteligencia artificial en la programación
-            </p>
         </div>
 
         <!-- ── Habilidades Blandas ── -->
@@ -105,6 +98,13 @@
             <h3 class="section-subtitle reveal" data-i18n="about.softTitle">Habilidades Blandas</h3>
             <div id="soft-skills-container" class="soft-skills-grid"></div>
         </div>
+    </section>
+
+    <section class="section" id="trayectoria">
+        <div class="section-header reveal">
+            <h2 class="section-title" data-i18n="timeline.title">Trayectoria</h2>
+        </div>
+        <div id="timeline-container" class="timeline"></div>
     </section>
 
 
@@ -237,8 +237,7 @@
                     <label for="contact-email" data-i18n="contact.emailLabel">Email:</label>
                     <input type="email" name="email" required placeholder="tu@email.com" class="contact-input"
                         id="contact-email" data-i18n-placeholder="contact.emailPlaceholder"
-                        pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
-                        title="Ingresa un email válido">
+                        pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$" title="Ingresa un email válido">
                     <p class="contact-error hidden" id="contact-email-error"></p>
                 </div>
 
@@ -251,7 +250,7 @@
                 <button type="submit" class="btn-primary" id="contact-submit" data-i18n="contact.send">Enviar
                     mensaje</button>
 
-                </form>
+            </form>
         </div>
 
         <!-- MODAL CONFIRMACIÓN CONTACTO -->

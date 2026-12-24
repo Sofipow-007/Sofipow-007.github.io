@@ -667,6 +667,26 @@ footer {
     margin-bottom: 18px;
 }
 
+.modal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#modal-demo {
+    color: #ffffff;
+    background: #32349a;
+    border-color: #32349a;
+    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.28);
+}
+
+#modal-demo:hover {
+    background: #5254c0;
+    border-color: #5254c0;
+    transform: translateY(-2px);
+    box-shadow: 0 16px 38px rgba(56, 189, 248, 0.36);
+}
+
 .modal-tech-wrapper {
     display: flex;
     flex-direction: column;
@@ -947,16 +967,34 @@ footer {
     max-width: 68ch;
 }
 
-#bio2 {
-    color: var(--text-soft);
-    font-size: 1.02rem;
-    max-width: 68ch;
+.trajectory-section {
+    margin-top: 32px;
 }
 
-#bio3 {
+.trajectory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.trajectory-card {
+    padding: 20px;
+    border-radius: var(--radius);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     color: var(--text-soft);
+    line-height: 1.5;
+}
+
+.trajectory-card-title {
+    color: var(--text);
+    font-family: "DM Serif Display", serif;
     font-size: 1.02rem;
-    max-width: 68ch;
+    font-weight: 400;
 }
 
 .avatar {
@@ -1246,6 +1284,143 @@ footer {
 
 .reveal-delay-5 {
     transition-delay: 0.5s;
+}
+
+/* ============ TRAYECTORIA ============ */
+.timeline {
+  position: relative;
+  padding-left: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--primary), var(--border));
+  border-radius: 999px;
+}
+
+.timeline-item {
+  position: relative;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.timeline-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -34px;
+  top: 26px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--primary);
+}
+
+.timeline-item.done .timeline-dot {
+  background: var(--primary);
+  box-shadow: 0 0 14px rgba(155, 123, 255, 0.55);
+}
+
+.timeline-item.progress .timeline-dot {
+  animation: dotPulse 2s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(155, 123, 255, 0.5); }
+  50%      { box-shadow: 0 0 0 8px rgba(155, 123, 255, 0); }
+}
+
+.timeline-card {
+  padding: 22px 24px;
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.timeline-card:hover {
+  border-color: var(--border-strong);
+  transform: translateX(4px);
+  background: var(--bg-card-2);
+}
+
+.timeline-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.timeline-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-family: "DM Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.timeline-badge.done {
+  color: #7be0a8;
+  background: rgba(123, 224, 168, 0.1);
+  border: 1px solid rgba(123, 224, 168, 0.3);
+}
+
+.timeline-badge.progress {
+  color: var(--primary);
+  background: var(--primary-soft);
+  border: 1px solid rgba(155, 123, 255, 0.3);
+}
+
+.timeline-date {
+  font-family: "DM Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.timeline-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.timeline-place {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.timeline-cert {
+  align-self: flex-start;
+  margin-top: 6px;
+  min-height: 38px;
+  padding: 0 16px;
+  font-size: 0.88rem;
+}
+
+.timeline-cert.disabled {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  cursor: default;
 }
 
 /* ============ RESPONSIVE ============ */
